@@ -22,7 +22,7 @@ M.S. Student, Structural & Cellular Science Lab, YCU
 M.S. student working across **both research and engineering** in AI drug discovery, medical imaging, and LLM pre-training and post-training. Through research & dev internships at universities, national labs, and startups, I've built hands-on experience in bioinformatics, data science, and reinforcement learning.
 
 - 🔬 Research at the intersection of **AI drug discovery**, **LLM pre-training & post-training** (RL / reasoning), and **AI safety**
-- 🏢 Research Intern **@ Matsuo Institute** · Research Assistant **@ NII, NII / LLMC** · Technical Trainee **@ AIST / AIRC**
+- 🏢 Research Intern **@ Matsuo Institute** · Research Assistant **@ NII, NII / LLMC** · Technical Trainee **@ AIST / AIRC** , **@AIST / CMB**
 - 🥈 **Kaggle Competition Expert** · 3× Silver — chasing Kaggle **Master** before I earn my Master's 🎓
 
 ---
